@@ -107,3 +107,7 @@ def switch_state(button):
     if button['state'] == NORMAL:             #Disables button once pressed
         button['state'] = DISABLED
         returned = True
+
+
+if __name__ == '__main__':
+    MainWindow.window.mainloop()              #Start the GUI event loop (without this the app closes instantly outside IDLE)
